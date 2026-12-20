@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrightSmile Dental Clinic — Implants, Braces, Whitening &amp; More</title>
+<meta name="description" content="BrightSmile Dental Clinic demo website: dental implants, orthodontics, whitening, veneers, root canal and pediatric dentistry with online appointment booking.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="BrightSmile Dental Clinic home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" role="img"><path d="M14 6c-5 0-9 4-9 10 0 4 1.6 6.2 2.4 10 .7 3.2 1.1 8.6 2 12.4.6 2.7 4.2 3 5.3.4 1-2.4 1.7-6.3 3.2-8.8.7-1.1 2.5-1.1 3.2 0 1.5 2.5 2.2 6.4 3.2 8.8 1.1 2.6 4.7 2.3 5.3-.4.9-3.8 1.3-9.2 2-12.4.8-3.8 2.4-6 2.4-10 0-6-4-10-9-10-3.4 0-4.8 1.6-8 1.6S17.4 6 14 6Z" fill="#fff"/><path d="M15 17c1.8 2 5.4 3 9 3s7.2-1 9-3" fill="none" stroke="#0fbfae" stroke-width="2.6" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">Bright<strong>Smile</strong><small>Dental Clinic</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#prices">Prices</a>
+      <a href="#estimator">Cost Estimator</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary btn-nav" href="#booking">Book appointment</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span> Now accepting new patients</p>
+        <h1>A healthier smile,<br><span class="grad">without the fear.</span></h1>
+        <p class="hero-lead">Gentle, modern dentistry for the whole family — implants, clear aligners, whitening and pain-free root canal treatment, all under one roof with clear prices before you sit in the chair.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#booking">Book a visit</a>
+          <a class="btn btn-ghost btn-lg" href="#estimator">Estimate my smile cost</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Same-week appointments</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>0% installment plans</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Free first consultation</li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="smile-card">
+          <svg class="big-tooth" viewBox="0 0 200 200">
+            <defs>
+              <linearGradient id="toothGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9f4f0"/>
+              </linearGradient>
+            </defs>
+            <path d="M58 22C38 22 24 38 24 60c0 15 6 23 9 38 2.6 12.4 4.2 33 7.6 47.6 2.4 10.2 16 11.4 20.2 1.6 3.8-9 6.4-24 12-33.4 2.6-4.4 9.6-4.4 12.2 0 5.6 9.4 8.2 24.4 12 33.4 4.2 9.8 17.8 8.6 20.2-1.6C160.6 131 162.2 110.4 164.8 98c3-15 9-23 9-38 0-22-14-38-34-38-13 0-18.4 6-33.8 6S71 22 58 22Z" transform="translate(2 18) scale(.96)" fill="url(#toothGrad)" stroke="#bfe9e2" stroke-width="3"/>
+            <circle cx="74" cy="78" r="6" fill="#073b4c"/>
+            <circle cx="126" cy="78" r="6" fill="#073b4c"/>
+            <path d="M72 100c8 10 18 15 28 15s20-5 28-15" fill="none" stroke="#0fbfae" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="56" cy="94" r="8" fill="#ffd6dd" opacity=".85"/>
+            <circle cx="144" cy="94" r="8" fill="#ffd6dd" opacity=".85"/>
+          </svg>
+          <div class="float-chip chip-a"><strong>4.9 / 5</strong><span>2,300+ patient reviews</span></div>
+          <div class="float-chip chip-b"><strong>Next opening</strong><span id="nextOpening">Tomorrow, 10:30 AM</span></div>
+          <div class="float-chip chip-c"><strong>15+ years</strong><span>of gentle dentistry</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <dl class="stats-bar">
+        <div><dt data-count="18">0</dt><dd>Years of practice</dd></div>
+        <div><dt data-count="24000">0</dt><dd>Smiles treated</dd></div>
+        <div><dt data-count="12">0</dt><dd>Dentists &amp; specialists</dd></div>
+        <div><dt data-count="98">0</dt><dd>% patients recommend us</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2>Dental services for every smile</h2>
+        <p>Tap any treatment to pre-fill the booking form. Every price below is a starting price — you always get an exact quote after your free consultation and X-ray.</p>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="section section-tint" id="doctors">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Meet the team</p>
+        <h2>Dentists patients actually ask for by name</h2>
+        <p>Specialists in implants, orthodontics, cosmetic dentistry and children&rsquo;s care — choose your doctor when you book, or let us match you.</p>
+      </div>
+      <div class="doctors-grid" id="doctorsGrid"></div>
+    </div>
+  </section>
+
+  <!-- PRICES -->
+  <section class="section" id="prices">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Transparent pricing</p>
+        <h2>Price list, no surprises</h2>
+        <p>Filter by category. Prices are demo starting prices in USD and include local anaesthesia where relevant.</p>
+      </div>
+      <div class="filter-tabs" id="priceTabs" role="tablist" aria-label="Price categories">
+        <button class="tab active" data-cat="all" role="tab" aria-selected="true">All</button>
+        <button class="tab" data-cat="general" role="tab" aria-selected="false">General</button>
+        <button class="tab" data-cat="cosmetic" role="tab" aria-selected="false">Cosmetic</button>
+        <button class="tab" data-cat="orthodontics" role="tab" aria-selected="false">Orthodontics</button>
+        <button class="tab" data-cat="surgery" role="tab" aria-selected="false">Surgery</button>
+      </div>
+      <div class="table-wrap">
+        <table class="price-table">
+          <thead><tr><th>Treatment</th><th>Category</th><th>Duration</th><th class="num">Starting price</th><th></th></tr></thead>
+          <tbody id="priceBody"></tbody>
+        </table>
+      </div>
+      <p class="table-note" id="priceCount"></p>
+    </div>
+  </section>
+
+  <!-- ESTIMATOR -->
+  <section class="section section-dark" id="estimator">
+    <div class="container">
+      <div class="section-head light">
+        <p class="eyebrow">Smile cost estimator</p>
+        <h2>Build your treatment plan &amp; see the total</h2>
+        <p>Tick the treatments you are considering, adjust quantities (for example, number of veneers), then spread the cost with our 0% installment plan.</p>
+      </div>
+      <div class="estimator-grid">
+        <div class="estimator-list" id="estimatorList"></div>
+        <aside class="estimator-summary" aria-live="polite">
+          <h3>Your estimate</h3>
+          <ul class="estimate-lines" id="estimateLines"><li class="empty">No treatments selected yet.</li></ul>
+          <div class="estimate-total"><span>Total</span><strong id="estimateTotal">$0</strong></div>
+          <label class="slider-label" for="monthsRange">Pay monthly over <strong id="monthsLabel">12 months</strong> (0% interest)</label>
+          <input type="range" id="monthsRange" min="3" max="24" step="1" value="12">
+          <div class="monthly-box"><span>Monthly payment</span><strong id="monthlyPayment">$0</strong></div>
+          <button class="btn btn-primary btn-block" id="estimatorBookBtn" type="button">Book a free consultation</button>
+          <p class="fine-print">Demo estimate only. Your final plan and price are confirmed after examination and X-rays.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section" id="booking">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Online booking</p>
+        <h2>Book your appointment in under a minute</h2>
+        <p>Pick a service, doctor, date and time. Your booking is saved on this device — you can review or cancel it below any time.</p>
+      </div>
+      <div class="booking-grid">
+        <form class="booking-form card" id="bookingForm" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="patientName">Full name *</label>
+              <input type="text" id="patientName" placeholder="e.g. Alex Morgan" autocomplete="name">
+              <small class="error" id="errName"></small>
+            </div>
+            <div class="field">
+              <label for="patientPhone">Phone number *</label>
+              <input type="tel" id="patientPhone" placeholder="e.g. +1 555 010 2233" autocomplete="tel">
+              <small class="error" id="errPhone"></small>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="serviceSelect">Service *</label>
+              <select id="serviceSelect"></select>
+              <small class="error" id="errService"></small>
+            </div>
+            <div class="field">
+              <label for="doctorSelect">Doctor</label>
+              <select id="doctorSelect"></select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="bookingDate">Preferred date *</label>
+            <input type="date" id="bookingDate">
+            <small class="error" id="errDate"></small>
+          </div>
+          <div class="field">
+            <label>Available time slots *</label>
+            <div class="slots" id="timeSlots"></div>
+            <small class="error" id="errTime"></small>
+          </div>
+          <div class="field">
+            <label for="bookingNotes">Notes for the dentist (optional)</label>
+            <textarea id="bookingNotes" rows="2" placeholder="Sensitivity, anxiety, previous treatment, insurance…"></textarea>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Confirm appointment</button>
+          <div class="confirmation" id="confirmation" hidden></div>
+        </form>
+
+        <aside class="booking-side">
+          <div class="card hours-card">
+            <h3>Opening hours</h3>
+            <ul class="hours-list">
+              <li><span>Monday – Friday</span><strong>8:00 AM – 8:00 PM</strong></li>
+              <li><span>Saturday</span><strong>9:00 AM – 5:00 PM</strong></li>
+              <li><span>Sunday</span><strong class="closed">Closed</strong></li>
+            </ul>
+            <p class="emergency">Dental emergency? Call <a href="tel:+15550102233">+1 (555) 010-2233</a> — we keep same-day emergency slots every morning.</p>
+          </div>
+          <div class="card my-appointments">
+            <h3>My appointments <span class="badge" id="apptCount">0</span></h3>
+            <div id="appointmentsList"><p class="empty-note">No appointments yet. Your confirmed bookings will appear here.</p></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section-tint" id="stories">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Patient stories</p>
+        <h2>Smiles we are proud of</h2>
+      </div>
+      <div class="testimonials-grid" id="testimonialsGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container narrow">
+      <div class="section-head">
+        <p class="eyebrow">Good questions</p>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-tint" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <p class="eyebrow">Visit us</p>
+        <h2>BrightSmile Dental Clinic</h2>
+        <p class="contact-lead">A calm, bright clinic two minutes from Central Station, with step-free access and free parking behind the building.</p>
+        <ul class="contact-list">
+          <li><strong>Address</strong><span>128 Pearl Street, Suite 4, Springfield</span></li>
+          <li><strong>Phone</strong><span><a href="tel:+15550102233">+1 (555) 010-2233</a></span></li>
+          <li><strong>Email</strong><span><a href="mailto:hello@brightsmile.example">hello@brightsmile.example</a></span></li>
+          <li><strong>Insurance</strong><span>Most major dental plans accepted — bring your card and we handle the paperwork.</span></li>
+        </ul>
+      </div>
+      <div class="map-card" aria-hidden="true">
+        <svg viewBox="0 0 520 340" class="map-svg">
+          <rect width="520" height="340" fill="#e6f5f2"/>
+          <path d="M0 90 H520 M0 200 H520 M0 290 H520 M110 0 V340 M260 0 V340 M400 0 V340" stroke="#ffffff" stroke-width="22"/>
+          <path d="M0 90 H520 M0 200 H520 M110 0 V340 M260 0 V340 M400 0 V340" stroke="#cfe7e1" stroke-width="2" stroke-dasharray="10 8"/>
+          <rect x="126" y="106" width="118" height="78" rx="10" fill="#cdeee7"/>
+          <rect x="276" y="16" width="108" height="58" rx="10" fill="#d7ecfb"/>
+          <rect x="16" y="216" width="78" height="58" rx="10" fill="#ffe9c9"/>
+          <rect x="416" y="216" width="88" height="58" rx="10" fill="#cdeee7"/>
+          <circle cx="330" cy="200" r="34" fill="#0fbfae" opacity=".18"/>
+          <path d="M330 158c-16 0-28 12-28 27 0 20 28 45 28 45s28-25 28-45c0-15-12-27-28-27Z" fill="#073b4c"/>
+          <circle cx="330" cy="186" r="11" fill="#fff"/>
+          <text x="330" y="262" text-anchor="middle" font-family="inherit" font-size="15" font-weight="700" fill="#073b4c">BrightSmile Clinic</text>
+          <text x="185" y="150" text-anchor="middle" font-size="12" fill="#4a7a72">Central Park</text>
+          <text x="330" y="50" text-anchor="middle" font-size="12" fill="#4a7a72">Central Station</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">Bright<strong>Smile</strong> Dental Clinic</p>
+      <p>Gentle, modern dentistry with honest prices — implants, orthodontics, cosmetic and family care.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h3>Explore</h3>
+      <a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#prices">Price list</a><a href="#booking">Book appointment</a>
+    </nav>
+    <div>
+      <h3>Opening hours</h3>
+      <p>Mon–Fri 8:00 AM – 8:00 PM<br>Sat 9:00 AM – 5:00 PM<br>Sun closed</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>Demo website — BrightSmile Dental Clinic, its doctors, prices and reviews are fictional and shown for portfolio purposes only. Nothing here is medical advice; please consult a qualified dentist for diagnosis and treatment.</p>
+    <p>&copy; <span id="year"></span> BrightSmile Dental Clinic (fictional demo).</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
